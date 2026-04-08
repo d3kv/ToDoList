@@ -1,0 +1,19 @@
+div{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 2cm;
+}
+
+.MensajeVacio{
+    font-size: medium;
+    margin-top: 5%;
+}
+
+button{
+    opacity: 0;
+}
+button:hover{
+    opacity: 1;
+    display: inline;
+}
